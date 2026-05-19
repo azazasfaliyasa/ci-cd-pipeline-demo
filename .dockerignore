@@ -1,0 +1,11 @@
+.git
+.github
+.vscode
+.idea
+
+README.md
+
+*.log
+.env
+
+app/main.exe
